@@ -1,66 +1,25 @@
-Usage
-myConnection.connect(targetURI, [, p1 ... pN])
-Parameters
-targetURI The Uniform Resource Identifier (URI) of the application on the Flash
-Communication Server that should run when the connection is made. To specify targetURI, use
-one of the following formats (items in brackets are optional):
-• rtmp:[port]/appName[/instanceName] (acceptable if the movie and the Flash
-Communication Server are on the same machine)
-• rtmp://host[:port]/appName[/instanceName]
+**Usage**  
+`[myConnection connect:targetURI vhost:vhost [parameters:pN]]`
 
-For example, the following URIs are formatted correctly:
-• rtmp://www.myCompany.com/myMainDirectory/groupChatApp/HelpDesk
-• rtmp:/sharedWhiteboardApp/June2002
-p1 ... pN Optional parameters of any type to be passed to the application specified in
-targetURI. If the application is unable to process the parameters in the order in which they are
-received, NetConnection.onStatus is invoked with the code property set to
-NetConnection.Connect.Rejected.
-Returns
-A Boolean value of true if you passed in a valid URI, false otherwise. (To determine if the
-connection was successfully completed, use NetConnection.onStatus.).
-Description
-Method; connects to an application on the Flash Communication Server. This method can also
-be used to communicate with an application server. For information, see Using Flash Remoting.
-If you want to use this connection for publishing or playing audio or video in real time, or to
-publish or play previously recorded audio or video streams, you must connect to the Flash
-Communication Server and then create a NetStream object within this NetConnection object.
-For more information, see the “NetStream (object)” entry.
-If you want to use this connection for synchronizing data among multiple clients or between the
-client and a server, you must connect to the Flash Communication Server and then create a
-remote shared object within this NetConnection object. For more information, see the
-“SharedObject (object)” entry.
-When you call this method, the NetConnection.onStatus event handler is invoked with an
-information object that specifies whether the connection succeeded or failed. For more
-information, see the example below and NetConnection.onStatus. If the connection is
-successful, NetConnection.isConnected is set to true.
-Because of network and thread timing issues, it is better to place a NetConnection.onStatus
-handler in a script before a NetConnection.connect method. Otherwise, the connection might
-complete before the script executes the onStatus handler initialization. Also, all security checks
-are made within the connect method, and notifications will be lost if the onStatus handler is
-not yet set up.
-If the specified connection is already open when you call this method, an implicit
-NetConnection.close method is invoked, and then the connection is reopened.
-During the connection process, any server responses to subsequent NetConnection.call,
-NetStream.send, or SharedObject.send methods are queued until the server authenticates the
-connection and NetConnection.onStatus is invoked. The call or send methods are then
-processed in the order received. Any pending updates to remote shared objects are also queued
-until the connection is successful, at which point they are transmitted to the server.
-Video and audio, however, are not queued during the connection process. Any video or audio
-that is streaming from the server is ignored until the connection is successfully completed. For
-example, confirm that the connection was successful before enabling a button that calls the
-NetStream.publish method.
+**Parameters**  
+`targetURI` - The Uniform Resource Identifier (URI) of the application on the communication server that should run when the connection is made. Use the following format (items in brackets are optional): `wss://host:port/appName[/instanceName]`. For example, the following URI is formatted correctly: wss://myCompany.com:8443/myMainDirectory/groupChatApp/HelpDesk.  
+`vhost` - a namespace to direct your communication applications to.  
+`parameters` - An optional parameter of `NSObject` type to be passed to the application specified in `targetURI`.
 
-If your connection fails, make sure you have met all the requirements for connecting successfully:
-• You are specifying the correct protocol name for connecting to the server (rtmp for the Flash
-Communication Server).
-• You are connecting to a valid application on the correct server.
-• You have a subdirectory in the FlashCom application directory with the same name as the
-application.
-• The server is running.
-To distinguish among different instances of a single application, pass a value for instanceName as
-part of targetURI. For example, you may want to give different groups of people access to the
-same application without having them interact with each other. To do so, you can open multiple
-chat rooms at the same time, as shown below.
+**Returns**  
+A Boolean value of `true` if you passed in a valid URI, `false` otherwise. (To determine if the connection was successfully completed, use `AfNetConnection.onStatus`.).
+
+**Description**  
+Method; connects to an application on the communication server. If you want to use this connection for publishing or playing audio or video in real time, or to publish or play previously recorded audio or video streams, you must connect to the communication server and then create a `Af2NetStream` object within this `Af2NetConnection` object. For more information, see the “[Af2NetStream (object)](https://github.com/affluxis/af2_cscobjd/wiki/Af2NetStream-(object))” entry. If you want to use this connection for synchronizing data among multiple clients or between the client and a server, you must connect to the communication server and then create a remote shared object within this `Af2NetConnection` object. For more information, see the “[Af2SharedObject (object)](https://github.com/affluxis/af2_cscobjd/wiki/Af2SharedObject-(object))” entry. When you call this method, the `Af2NetConnection.onStatus` event handler is invoked with an information object that specifies whether the connection succeeded or failed. For more information, see the example below and `Af2NetConnection.onStatus`. If the connection is successful, `Af2NetConnection.isConnected` is set to `true`. Because of network and thread timing issues, it is better to place a `Af2NetConnection.onStatus` handler in a script before a `Af2NetConnection.connect` method. Otherwise, the connection might complete before the script executes the `onStatus` handler initialization. Also, all security checks
+are made within the connect method, and notifications will be lost if the `onStatus` handler is not yet set up. If the specified connection is already open when you call this method, an implicit `Af2NetConnection.close` method is invoked, and then the connection is reopened. During the connection process, any server responses to subsequent `Af2NetConnection.call`, `Af2NetStream.send`, or `Af2SharedObject.send` methods are queued until the server authenticates the connection and `Af2NetConnection.onStatus` is invoked. The `call` or `send` methods are then processed in the order received. Any pending updates to remote shared objects are also queued until the connection is successful, at which point they are transmitted to the server. Video and audio, however, are not queued during the connection process. Any video or audio that is streaming from the server is ignored until the connection is successfully completed. For example, confirm that the connection was successful before enabling a button that calls the `Af2NetStream.publish` method. If your connection fails, make sure you have met all the requirements for connecting successfully:
+
+* You are specifying the correct protocol name for connecting to the server (wss for the communication server).
+* You are connecting to a valid application on the correct server.
+* You have a subdirectory in the applications directory with the same name as the application.
+* The server is running.
+
+To distinguish among different instances of a single application, pass a value for `instanceName` as part of `targetURI`. For example, you may want to give different groups of people access to the same application without having them interact with each other. To do so, you can open multiple chat rooms at the same time, as shown below.
+
 nc.connect("rtmp://www.myserver.com/chatApp/peopleWhoSew")
 nc.connect("rtmp://www.myserver.com/chatApp/peopleWhoKnit")
 In another case, you may have an application named “lectureSeries” that records and plays back
