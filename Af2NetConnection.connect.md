@@ -20,11 +20,11 @@ are made within the connect method, and notifications will be lost if the `onSta
 
 To distinguish among different instances of a single application, pass a value for `instanceName` as part of `targetURI`. For example, you may want to give different groups of people access to the same application without having them interact with each other. To do so, you can open multiple chat rooms at the same time, as shown below.
 
-nc.connect("rtmp://www.myserver.com/chatApp/peopleWhoSew")
-nc.connect("rtmp://www.myserver.com/chatApp/peopleWhoKnit")
-In another case, you may have an application named “lectureSeries” that records and plays back
-classroom lectures. To save individual lectures, pass a different value for instanceName each time
-you record a lecture, as shown below.
+`[nc connect:@"wss://myserver.com:8443/chatApp/peopleWhoSew" vhost:@"vhost"];`  
+`[nc connect:@"wss://myserver.com:8443/chatApp/peopleWhoKnit" vhost:@"vhost"];`
+
+In another case, you may have an application named “lectureSeries” that records and plays back classroom lectures. To save individual lectures, pass a different value for `instanceName` each time you record a lecture, as shown below.
+
 // Record Monday’s lecture
 nc.connect("rtmp://www.myserver.com/lectureSeries/Monday");
 ...
