@@ -50,7 +50,7 @@ For information on where recorded streams are stored on the server, see [Af2NetS
 **Example**  
 The following example connects to the `funAndGames` application on the Affluxis server.
 
-`con = [Af2NetConnection alloc] init];`  
+`con = [[Af2NetConnection alloc] init];`  
 `[con connect:@"rtmp://real.macromedia.com/funAndGames" vhost:@"vhost");`
 
 **See also**
