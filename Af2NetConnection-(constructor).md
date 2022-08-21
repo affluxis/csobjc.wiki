@@ -13,7 +13,7 @@ Constructor; creates an object that can be used to connect iOS/iPadOs runtime to
 **Example**  
 The following `[doConnect]` function uses the Af2NetConnection constructor to create a new connection and connect to the server.
 
-`function doConnect() {`  
+`- (void)doConnect {`  
  `// Make a new connection object`  
  `connection = [[Af2NetConnection alloc] init];`  
  `// Connect to the service`  
