@@ -25,25 +25,26 @@ To distinguish among different instances of a single application, pass a value f
 
 In another case, you may have an application named “lectureSeries” that records and plays back classroom lectures. To save individual lectures, pass a different value for `instanceName` each time you record a lecture, as shown below.
 
-// Record Monday’s lecture
-nc.connect("rtmp://www.myserver.com/lectureSeries/Monday");
-...
-ns.connect(nc);
-ns.publish("lecture", "record");
-// Record Tuesday’s lecture
-nc.connect("rtmp://www.myserver.com/lectureSeries/Tuesday");
-...
-ns.connect(nc);
-ns.publish("lecture", "record");
-// and so on
-// Play back one of the lectures
-nc.connect("rtmp://www.myserver.com/lectureSeries/Monday");
-...
-ns.connect(nc);
-ns.play("lecture")
-You can also nest instance names, as shown below.
-nc.connect("rtmp://www.myserver.com/chatApp/peopleWhoSew/Monday")
-nc.connect("rtmp://www.myserver.com/chatApp/peopleWhoSew/Tuesday")
+`// Record Monday’s lecture`  
+`[nc connect@"wss://myserver.com:8443/lectureSeries/Monday" vhost:@"vhost");`  
+`...`  
+`[ns connect:nc];`  
+`[ns publish:@"lecture" mode:@"record"];`  
+`// Record Tuesday’s lecture`  
+`[nc connect:@"wss://myserver.com:8444/lectureSeries/Tuesday" vhost:@"vhost"];`  
+`...`  
+`[ns connect:nc];`  
+`[ns publish:@"lecture" mode:@"record"];`  
+`// and so on`  
+`// Play back one of the lectures`  
+`[nc connect:@"wss://myserver.com:8443/lectureSeries/Monday" vhost:@"vhost"];`  
+`...`  
+`[ns connect:nc];`  
+`[ns play:@"lecture"];`  
+`You can also nest instance names, as shown below.`  
+`[nc connect:@"rtmp://www.myserver.com/chatApp/peopleWhoSew/Monday" vhost:@"vhost"];`  
+`[nc connect:@"rtmp://www.myserver.com/chatApp/peopleWhoSew/Tuesday" vhost:@"vhost"];`  
+
 For information on where recorded streams are stored on the server, see NetStream.publish.
 
 Understanding file naming and domains used with this method
