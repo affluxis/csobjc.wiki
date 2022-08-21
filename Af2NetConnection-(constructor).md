@@ -21,4 +21,4 @@ The following `[doConnect]` function uses the Af2NetConnection constructor to cr
 `}`
 
 **See also**  
-NetConnection.connect
+Af2NetConnection.connect
