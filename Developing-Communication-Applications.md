@@ -1,3 +1,0 @@
-Welcome to Affluxis Communication Server!
-
-The Affluxis Communication Server provides the technology to integrate streaming audio, video, and data into an Objective-C application using the Real-Time Messaging Protocol Secure (RTMPS), without requiring users to have anything but the current Objective-C client. The ability to integrate communication into your Objective-C application supports the development of a wide variety of multiuser collaboration applications, such as chat, webcasts, whiteboards, and multiuser games. The Affluxis Communication Server also enables scalability, by means of distributing your application’s processing among multiple servers, and extensibility, by means of communicating with external sources such as application servers or databases.
