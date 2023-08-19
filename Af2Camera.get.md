@@ -13,9 +13,9 @@ Method; returns a reference to a Af2Camera object for capturing video. To actual
 **Example**  
 The following example captures and displays video locally within an object named `myVid`.
 
-`myCam = Af2Camera.get();`  
-`myRndr = myCam.getRenderer();`  
-`myView.addSubview(myRndr);`
+`myCam = [Af2Camera get];`  
+`myRndr = [myCam getRenderer];`  
+`[myView addSubview:myRndr];`
 
 **See also**  
 [Af2Camera.index](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.index), [Af2Camera.names](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.names), [Af2Camera.setMode](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.setMode), [Af2NetStream.attachAudio](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.attachAudio), [Af2System.showSettings](https://github.com/affluxis/af2_cscobjc/wiki/Af2System.showSettings), [Af2Video.attachVideo](https://github.com/affluxis/af2_cscobjc/wiki/Af2Video.attachVideo)
