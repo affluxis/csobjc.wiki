@@ -7,7 +7,7 @@ Read-only property; the maximum rate at which you want the camera to capture dat
 **Example**  
 The following example sets the fps rate of the active camera, `myCam.fps`.
 
-`myCam.setMode(800, 600, 30);`
+`[myCam setMode:800 height:600 fps:30];`
 
 **See also**  
 [Af2Camera.setMode](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.setMode)
