@@ -14,4 +14,4 @@ The following examples illustrate how to use this method to control bandwidth.
 `[activeCamera setQuality:8192];`
 
 **See also**  
-[Af2Camera.bandwidth](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.bandwidth)
+[Af2Camera.bandwidth](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.bandwidth)
