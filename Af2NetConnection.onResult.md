@@ -12,10 +12,10 @@ Event handler; invoked when a server responds with a message.
 **Example**  
 The following example writes data about the result of a server-to-client (return) call.
 
-`connection.onResult = function(info) {`  
-  `log += 'Application status.\n';`  
-  `log += 'Method: ' + info.method + '\n';`  
-  `log += 'Application: ' + info.application + '\n';`  
+`- (NSObject *)onResult:(Af2Result *)info {`  
+  `NSLog(@"%@", @"Application status.");`  
+  `NSLog(@"%@%@", @"Method: ", [info method]);`  
+  `NSLog(@"%@%@", @"Application: ", [info application]);`  
 `}`
 
 **See also**  
