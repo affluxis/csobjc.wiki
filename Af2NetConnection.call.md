@@ -12,9 +12,9 @@ Method; invokes a command or method on the server. You must create a server-side
 **Example**  
 The following function checks for a message, sends it, then clears the local string.
 
-`function mySend() {`  
-  `if(length(msg) > 0) {`  
-    `connection.call('message', false, msg);`  
-  `}`  
+`- (void)mySend {`  
+  `Af2Message *msg = [[Af2Message alloc] init]];`  
+  `[msg setName:@"affluxis"];`  
+  `[connection call:@"message" result:NO, parameters:msg);`  
   `msg = '';`  
 `}`
