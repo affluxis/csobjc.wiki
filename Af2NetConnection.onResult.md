@@ -16,6 +16,7 @@ The following example writes data about the result of a server-to-client (return
   `NSLog(@"%@", @"Application status.");`  
   `NSLog(@"%@%@", @"Method: ", [info method]);`  
   `NSLog(@"%@%@", @"Application: ", [info application]);`  
+  `return nil;`  
 `}`
 
 **See also**  
