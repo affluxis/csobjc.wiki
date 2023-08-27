@@ -12,11 +12,11 @@ Event handler; invoked when a status change or error is posted for the `Af2NetCo
 **Example**  
 The following example writes data about the connection to a log file.
 
-`reconnection.onStatus = function(info) {`  
-  `log += 'Recording stream status.\n';`  
-  `log += 'Event: ' + info.code + '\n';`  
-  `log += 'Type: ' + info.level + '\n';`  
-  `log += 'Message: ' + info.descript + '\n';`  
+`- (void)onStatus:(Af2Status *)info {`  
+  `NSLog(@"%@", @"Recording stream status");`  
+  `NSLog(@"%@%@", @"Event: ", [info code]);`  
+  `NSLog(@"%@%@", @"Type: ", [info level]);`  
+  `NSLog(@"%@%@", @"Message: ", [info descript]);`  
 `}`
 
 **See also**  
