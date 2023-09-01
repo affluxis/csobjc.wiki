@@ -5,7 +5,7 @@
 `index` - An optional zero-based integer that specifies which microphone to get, as determined from the array returned by `Af2Microphone.names`. To get the default microphone (which is recommended for most applications), omit this parameter.
 
 **Returns**  
-If `index` is not specified, this method returns a reference to the default microphone or, if it is not available, to the first available microphone. If no microphones are available or installed, the method returns `undefined`. If `index` is specified, this method returns a reference to the requested microphone, or `undefined` if it is not available.
+If `index` is not specified, this method returns a reference to the default microphone or, if it is not available, to the first available microphone. If no microphones are available or installed, the method returns `nil`. If `index` is specified, this method returns a reference to the requested microphone, or `nil` if it is not available.
 
 **Description**  
 Method; returns a reference to a Af2Microphone object for capturing audio. To actually begin capturing the audio, you must attach the Af2Microphone object to a Af2NetStream object. The Af2NetStream object is available only with the server. Unlike objects that you create using the `new` constructor, multiple calls to `Af2Microphone.get` reference the same microphone. Thus, if your script contains the lines
