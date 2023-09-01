@@ -2,7 +2,7 @@ The Af2NetStream object opens a one-way streaming connection between the client 
 
 1. Use `[[Af2NetConnection alloc] init]` to create a Af2NetConnection object.
 2. Use `[Af2NetConnection connect:@"subdomain.domain.com/appName/appInstanceName"]` to connect the application to the server.
-3. Use `[[Af2NetStream allo] init:connection]` to create a data stream over the connection.
+3. Use `[[Af2NetStream alloc] init:connection]` to create a data stream over the connection.
 4. Use `Af2NetStream.attachAudio(audioSource)` to capture and send audio over the stream, and `Af2NetStream.attachVideo(videoSource)` to capture and send video over the stream.
 5. Use `Af2NetStream.publish(publishName)` to give this stream a unique name and send data over the stream to the server, so others can receive it. You can also record the data as you publish it, so that users can play it back later. Client runtimes that subscribe to this stream will use the name specified here; that is, they will call the same `Af2NetConnection.connect` method as the publisher, and then call a `Af2NetStream.play(publishName)` method. They will also have to call `Af2NetStream.getRenderer()` to display the video.
 
