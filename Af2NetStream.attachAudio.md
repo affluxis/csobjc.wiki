@@ -13,4 +13,4 @@ The following code attaches a microphone to a network stream.
 `[srcStream attachAudio:myMic];`
 
 **See also**  
-[[Af2Microphone:object]](https://github.com/affluxis/af2_cscjs/wiki/Af2Microphone-(object)), [[Af2NetStream attachVideo]](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.attachVideo), [[Af2NetStream publish]](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.publish)
+[[Af2Microphone:object]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Microphone-(object)), [[Af2NetStream attachVideo]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.attachVideo), [[Af2NetStream publish]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.publish)
