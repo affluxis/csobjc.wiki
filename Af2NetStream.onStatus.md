@@ -1,5 +1,5 @@
 **Usage**  
-`myStream.onStatus = function(info) {`  
+`- (void)onStatus:(Af2Status *)info {`  
   `// Your code here`  
 `}`
 
