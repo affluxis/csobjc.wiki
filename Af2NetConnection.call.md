@@ -1,9 +1,9 @@
 **Usage**  
-`myConnection.call(remoteMethod [, resultBool, pN])`
+`[myConnection call:remoteMethod [, resultBool, pN]]`
 
 **Parameters**  
 `remoteMethod` - A parameter assigned to a callable object instance on the server.  
-`resultBool` - A boolean value to specify if a `Af2NetConnection.onResult` event handler to be called on server return of the call. If you don’t need a result object, pass `false`.  
+`resultBool` - A boolean value to specify if a `[Af2NetConnection onResult]` event handler to be called on server return of the call. If you don’t need a result object, pass `NO`.  
 `pN` - Optional parameters to be passed to the specified method.
 
 **Description**  
@@ -16,5 +16,5 @@ The following function checks for a message, sends it, then clears the local str
   `Af2Message *msg = [[Af2Message alloc] init]];`  
   `[msg setName:@"affluxis"];`  
   `[connection call:@"message" result:NO, parameters:msg);`  
-  `msg = '';`  
+  `msg setName = '';`  
 `}`
