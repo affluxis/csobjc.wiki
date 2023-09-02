@@ -9,7 +9,7 @@ Method; stops publishing or playing all data on the stream, and makes the stream
 * To stop play on a subscribing stream without closing the stream or changing the stream type, use `[myStream play:NO]`.
 
 **Example**  
-The following onDisconnect() function closes a stream.
+The following [self onDisconnect] function closes a stream.
 
 `- (void)onDisconnect {`  
   `// Stops publishing the stream.`  
