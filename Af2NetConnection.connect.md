@@ -3,7 +3,7 @@
 
 **Parameters**  
 `targetURI` - The Uniform Resource Identifier (URI) of the application on the server that should run when the connection is made. To specify targetURI, use the following format (items in brackets are optional): `subdomain.domain.com/appName[/instanceName]`, `subdomain.domain.com/sharedWhiteboardApp/June2002`.  
-`pN` - Optional parameters of object type to be passed to the application specified in `targetURI`.
+`parameters` - Optional parameters of object type to be passed to the application specified in `targetURI`.
 
 **Returns**  
 A Boolean value of `true` if you passed in a valid URI, `false` otherwise. (To determine if the connection was successfully completed, use `Af2NetConnection.onStatus`).
