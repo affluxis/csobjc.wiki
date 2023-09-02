@@ -5,6 +5,6 @@ Due to platform limitations/peculiarities, the following rules apply:
 - Only one level of application instance is supported with Af2NetConnection.
 
 Due to non-desktop platform limitations/peculiarities, the following rules apply:  
-- The same `Af2Camera.index` is to be used with `Af2NetStream.attachAudio` & `Af2Video.attachVideo`.
-- `Af2Camera.setMode` & `Af2Camera.setQuality` functions have effect only before `Af2NetStream.publish` is called.
-- It is advisable to issue `Af2System.showSettings(0)` command for the user to allow access to local media.
+- The same `[Af2Camera index]` is to be used with `[Af2NetStream attachAudio]` & `[Af2Video attachVideo]`.
+- `[Af2Camera setMode]` & `[Af2Camera setQuality]` functions have effect only before `[Af2NetStream publish]` is called.
+- It is advisable to issue `[Af2System showSettings:0]` command for the user to allow access to local media.
