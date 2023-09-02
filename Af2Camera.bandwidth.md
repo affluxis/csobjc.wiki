@@ -1,5 +1,5 @@
 **Usage**  
-`activeCamera.bandwidth`
+`[activeCamera bandwidth]`
 
 **Description**  
 Read-only property; an integer that specifies the maximum amount of bandwidth the current outgoing video feed can use, in bytes. To set this property, use `[Af2Camera setQuality]`.
