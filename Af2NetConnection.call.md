@@ -15,6 +15,6 @@ The following function checks for a message, sends it, then clears the local str
 `- (void)mySend {`  
   `Af2Message *msg = [[Af2Message alloc] init]];`  
   `[msg setName:@"affluxis"];`  
-  `[connection call:@"message" result:NO, parameters:msg);`  
+  `[connection call:@"message" result:NO, parameters:msg];`  
   `[msg setName:@""];`  
 `}`
