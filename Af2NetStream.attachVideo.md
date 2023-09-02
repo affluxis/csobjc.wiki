@@ -26,4 +26,4 @@ The following function publishes a stream containing the camera output.
 `}`
 
 **See also**  
-[[Af2Camera:object]](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera-(object)), [[Af2Camera setMode]](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.setMode), [[Af2NetStream publish]](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.publish), [[Af2NetStream getRenderer]](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.getRenderer)
+[[Af2Camera:object]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera-(object)), [[Af2Camera setMode]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.setMode), [[Af2NetStream publish]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.publish), [[Af2NetStream getRenderer]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.getRenderer)
