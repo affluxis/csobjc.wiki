@@ -1,10 +1,10 @@
 **Usage**  
-`myConnection.onResult = function(infoObject) {`  
+`myConnection.onResult = function(info) {`  
   `// Your code here`  
 `}`
 
 **Parameters**  
-`infoObject` - A parameter defined according to the result.
+`info` - A parameter defined according to the result.
 
 **Description**  
 Event handler; invoked when a server responds with a message.
@@ -20,4 +20,4 @@ The following example writes data about the result of a server-to-client (return
 `}`
 
 **See also**  
-[Af2NetConnection.call](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetConnection.call), [Af2NetConnection.close](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetConnection.close), [Af2NetConnection.connect](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetConnection.connect), [Af2NetConnection.onStatus](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetConnection.onStatus)
+[[Af2NetConnection call]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetConnection.call), [[Af2NetConnection close]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetConnection.close), [[Af2NetConnection connect]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetConnection.connect), [[Af2NetConnection onStatus]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetConnection.onStatus)
