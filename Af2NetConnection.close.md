@@ -7,7 +7,7 @@ Method; closes the connection with the server and invokes `[Af2NetConnection onS
 **Example**  
 The following `[self disconnect]` function stops the published stream, then calls `Af2NetConnection.close` to delete the source connection. With no source stream to play, the destination stream automatically ends and is deleted.
 
-`- (void)disconnect {`  
+`- (void)[self disconnect] {`  
   `// Stops publishing the stream.`  
   `[srcStream close];`  
   `// Deletes the source stream connection.`  
