@@ -19,7 +19,7 @@ The following function publishes a stream containing the camera output.
   `// not sending the camera activity to the server.`  
   `[srcStream attachVideo:myCam];`  
   `// Get the stream name from the user input.`  
-  `mySubj = [subject];`  
+  `mySubj = subject;`  
   `// Assuming the user named the stream ’webCamStream’,`  
   `// publish the live camera activity as 'webCamStream'.`  
   `[srcStream publish:mySubj];`  
