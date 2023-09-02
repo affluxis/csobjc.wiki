@@ -1,5 +1,5 @@
 **Usage**  
-`activeCamera.name`
+`[activeCamera name]`
 
 **Description**  
 Read-only property; a string that specifies the name of the current camera, as returned by the camera hardware.
