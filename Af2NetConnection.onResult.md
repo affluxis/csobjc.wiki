@@ -1,6 +1,7 @@
 **Usage**  
-`myConnection.onResult = function(info) {`  
+`- (NSObject *)onResult:(Af2Result *)info {`   
   `// Your code here`  
+  `return nil;`  
 `}`
 
 **Parameters**  
