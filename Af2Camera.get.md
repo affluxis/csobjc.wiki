@@ -1,5 +1,5 @@
 **Usage**  
-`Af2Camera.get([index])`
+`[Af2Camera get[:index]]`
 
 **Parameters**  
 `index` - An optional zero-based integer that specifies which camera to get, as determined from the array returned by `Af2Camera.names`. To get the default camera (which is recommended for most applications), omit this parameter.
