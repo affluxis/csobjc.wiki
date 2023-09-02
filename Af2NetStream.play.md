@@ -2,10 +2,10 @@
 `[mystream play:whatToPlay | no]`  
 
 **Parameters**  
-`whatToPlay` - An identifying name for live data published by `[Af2NetStream publish]` or `NO`. If you pass `NO`, the stream stops playing and any additional parameters you send are ignored.
+`whatToPlay` - An identifying name for live data published by `[Af2NetStream publish]` or `@"no"`. If you pass `@"no"`, the stream stops playing and any additional parameters you send are ignored.
 
 **Description**  
-Method; feeds streaming audio and video being published on the server to the client. This method is available only to clients subscribed to the specified stream, not to the stream’s publisher. To view video data, you must call a `[Af2NetStream getRenderer]` method; audio being streamed with the video will be played automatically. This method can invoke `[Af2NetStream onStatus]` with a number of different information objects. For example, if the specified stream isn’t found, `[NetStream onStatus]` is called with a code property of `Af2NetStream.Play.StreamNotFound`.
+Method; feeds streaming audio and video being published on the server to the client. This method is available only to clients subscribed to the specified stream, not to the stream’s publisher. To view video data, you must call a `[Af2NetStream getRenderer]` method; audio being streamed with the video will be played automatically. This method can invoke `[Af2NetStream onStatus]` with a number of different information objects. For example, if the specified stream isn’t found, `[Af2NetStream onStatus]` is called with a code property of `Af2NetStream.Play.StreamNotFound`.
 
 **Example**  
 The following examples show some ways to use this method to play back live streams.
