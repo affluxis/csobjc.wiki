@@ -10,7 +10,7 @@ The following example sets the height of the active camera, `[myCam height]`.
 `[myCam setMode:800 height:600 fps:30];`
 
 **See also**  
-[Af2Camera.setMode](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.setMode), [Af2Camera.width](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.width)
+[[Af2Camera setMode]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.setMode), [[Af2Camera width]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.width)
 
 
 
