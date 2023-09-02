@@ -10,4 +10,4 @@ The following example displays camera's bandwidth.
 `NSLog(@"%@%lu", @"Bandwidth: ", (unsigned long)[myCam bandwidth]);`
 
 **See also**  
-[Af2Camera.setQuality](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.setQuality)
+[[Af2Camera setQuality]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.setQuality)
