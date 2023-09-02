@@ -3,8 +3,8 @@
 
 **Parameters**  
 `remoteMethod` - A parameter assigned to a callable object instance on the server.  
-`resultBool` - A boolean value to specify if a `[Af2NetConnection onResult]` event handler to be called on server return of the call. If you don’t need a result object, pass `NO`.  
-`pN` - Optional parameters to be passed to the specified method.
+`result` - A boolean value to specify if a `Af2NetConnection.onResult` event handler to be called on server return of the call. If you don’t need a result object, pass `false`.  
+`parameters` - Optional parameters object to be passed to the specified method.
 
 **Description**  
 Method; invokes a command or method on the server. You must create a server-side function to define this method.
