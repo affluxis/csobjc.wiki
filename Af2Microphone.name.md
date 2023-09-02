@@ -1,5 +1,5 @@
 **Usage**  
-`activeMicrophone.name`
+`[activeMicrophone name]`
 
 **Description**  
 Read-only property; a string that specifies the name of the current sound capture device, as returned by the sound capture hardware.
@@ -11,4 +11,4 @@ The following example displays the name of the default microphone in the Console
 `NSLog(@"%@%@" @"The microphone name is: ", [myMic name]);`
 
 **See also**  
-[Af2Microphone.get](https://github.com/affluxis/af2_cscobjc/wiki/Af2Microphone.get), [Af2Microphone.names](https://github.com/affluxis/af2_cscobjc/wiki/Af2Microphone.names)
+[[Af2Microphone get]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Microphone.get), [[Af2Microphone names]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Microphone.names)
