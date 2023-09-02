@@ -1,5 +1,5 @@
 **Usage**  
-`myConnection.connect(targetURI [, parameters])`
+`[myConnection connect:targetURI [, parameters]]`
 
 **Parameters**  
 `targetURI` - The Uniform Resource Identifier (URI) of the application on the server that should run when the connection is made. To specify targetURI, use the following format (items in brackets are optional): `subdomain.domain.com/appName[/instanceName]`, `subdomain.domain.com/sharedWhiteboardApp/June2002`.  
