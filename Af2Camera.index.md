@@ -1,8 +1,8 @@
 **Usage**  
-`activeCamera.index`
+`[activeCamera index]`
 
 **Description**  
-Read-only property; a zero-based integer that specifies the index of the camera, as reflected in the array returned by `Af2Camera.names`.
+Read-only property; a zero-based integer that specifies the index of the camera, as reflected in the array returned by `[Af2Camera names]`.
 
 **Example**  
 The following example gets the camera that has the value of `index`.
