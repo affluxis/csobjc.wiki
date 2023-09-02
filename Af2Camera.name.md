@@ -11,4 +11,4 @@ The following example displays the name of the default camera in the Console win
 `NSLog(@"%@%@", @"The camera name is: ", [myCam name]);`
 
 **See also**  
-[Af2Camera.get](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.get), [Af2Camera.names](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.names)
+[[Af2Camera get]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.get), [[Af2Camera names]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.names)
