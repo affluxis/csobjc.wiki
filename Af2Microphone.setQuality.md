@@ -1,5 +1,5 @@
 **Usage**  
-`activeMicrophone.setQuality(bandwidth)`
+`[activeMicrophone setQuality:bandwidth]`
 
 **Parameters**  
 `bandwidth` - An integer that specifies the maximum amount of bandwidth the current outgoing microphone can use, in bytes per second. The default value is 125000 KB/s, 1 Mbps.
@@ -14,4 +14,4 @@ The following examples illustrate how to use this method to control bandwidth.
 `[activeMic setQuality:8192];`
 
 **See also**  
-[Af2Microphone.bandwidth](https://github.com/affluxis/af2_cscobjc/wiki/Af2Microphone.bandwidth)
+[[Af2Microphone bandwidth]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Microphone.bandwidth)
