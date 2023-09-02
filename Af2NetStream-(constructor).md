@@ -1,5 +1,5 @@
 **Usage**  
-`new Af2NetStream(netConnection)`
+`[[Af2NetStream alloc] init:netConnection]`
 
 **Parameters**  
 `netConnection` - A Af2NetConnection object to communicate with the server.
@@ -8,7 +8,7 @@
 A Af2NetStream object.
 
 **Description**  
-Constructor; creates a stream that can be used for publishing (sending) or playing (receiving) data through the specified server connection. You can’t publish and play data over the same stream at the same time. For example, if you are publishing on a stream and then call `Af2NetStream.play`, an implicit `Af2NetStream.close` method is called; the publishing stream then becomes a subscribing stream. However, you can create multiple streams that run simultaneously over the same connection: one stream publishes and another stream plays.
+Constructor; creates a stream that can be used for publishing (sending) or playing (receiving) data through the specified server connection. You can’t publish and play data over the same stream at the same time. For example, if you are publishing on a stream and then call `[Af2NetStream play]`, an implicit `[Af2NetStream close]` method is called; the publishing stream then becomes a subscribing stream. However, you can create multiple streams that run simultaneously over the same connection: one stream publishes and another stream plays.
 
 **Example**  
 The following example shows how a publishing client and a subscribing client can connect to the server and then open an application stream for sending (publishing) or receiving (playing) data over this connection.
@@ -31,4 +31,4 @@ The following example shows how a publishing client and a subscribing client can
 `[myStream play:@"myWeddingVideo"];`
 
 **See also**  
-[Af2NetConnection (object)](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetConnection-(object)), [Af2NetStream.attachAudio](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.attachAudio), [Af2NetStream.attachVideo](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.attachVideo), [Af2NetStream.play](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.play), [Af2NetStream.publish](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.publish), [Af2NetStream.getRenderer](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.getRenderer)
+[[Af2NetConnection:object]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetConnection-(object)), [[Af2NetStream attachAudio]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.attachAudio), [[Af2NetStream attachVideo]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.attachVideo), [[Af2NetStream play]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.play), [[Af2NetStream publish]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.publish), [[Af2NetStream getRenderer]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetStream.getRenderer)
