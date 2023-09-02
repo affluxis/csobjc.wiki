@@ -8,11 +8,8 @@ Read-only property; a Boolean value indicating whether the client is connected t
 The following example is attached to a toggle push button. When the user clicks the button, if the user is connected to the server, the connection is closed. If the user is not connected, a connection is established.
 
 `- (void)onCLick {`  
-  `if([connection isConnected] == YES) {`  
-    `[connection close]; `  
-  `} else {`  
-    `[connection connect:myURI];`  
-  `}`  
+  `if([connection isConnected] == YES) [connection close]; `  
+  `else [connection connect:myURI];`   
 `}`
 
 **See also**  
