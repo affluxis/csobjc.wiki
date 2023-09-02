@@ -1,5 +1,5 @@
 **Usage**  
-`activeCamera.height`
+`[activeCamera height]`
 
 **Description**  
 Read-only property; the current capture height, in pixels. To set a value for this property, use `[Af2Camera setMode]`.
