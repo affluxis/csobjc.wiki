@@ -11,4 +11,4 @@ The following example uses the default camera.
 `if([camArray count] > 1) [Af2System showSettings:3];`
 
 **See also**  
-[Af2Camera.get](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.get), [Af2Camera.index](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.index)
+[[Af2Camera get]](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.get), [[Af2Camera index]](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.index)
