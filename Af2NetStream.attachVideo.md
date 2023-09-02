@@ -10,19 +10,19 @@ Method; starts capturing video from the specified source, or stops capturing if 
 **Example**  
 The following function publishes a stream containing the camera output.
 
-`function pubLive() {`  
+`- (void)pubLive {`  
   `// Create a new source stream.`  
-  `srcStream = new Af2NetStream(connection);`  
+  `srcStream = [[Af2NetStream alloc] init:connection];`  
   `// Attach the camera activity to the source stream. This`  
   `// call causes a warning message to show which service is`  
   `// requesting access. It also gives the user the option of`  
   `// not sending the camera activity to the server.`  
-  `srcStream.attachVideo(myCam);`  
+  `[srcStream attachVideo:myCam];`  
   `// Get the stream name from the user input.`  
-  `mySubj = subject;`  
+  `mySubj = [subject];`  
   `// Assuming the user named the stream ’webCamStream’,`  
   `// publish the live camera activity as 'webCamStream'.`  
-  `srcStream.publish(mySubj);`  
+  `[srcStream publish:mySubj];`  
 `}`
 
 **See also**  
