@@ -13,11 +13,13 @@ The following example connects to a shared object and initializes it.
 `- (void)getMaster {`  
   `trace('getMaster called');`  
   `master = Af2SharedObject.get('master', true);`  
-  `master.onSync = function (listVal) {`  
-    `getPlayList();`  
-    `trace('SO: ' + so.data[currentPlaylist]);`  
-  `}`  
+  `[master setDelegate:self];`  
   `master.connect(con);`  
+`}`  
+`- (void)onSync:(Af2Sync *)info {`  
+  `NSDictionary *dct = [master data][currentPlaylist];`  
+  `NSString *name = [dct objectForKey:@"name"];`  
+  `NSLog(@"%@%@", @"SO: ", name);`  
 `}`
 
 **See also**  
