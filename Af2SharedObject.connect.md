@@ -21,4 +21,4 @@ The following example connects to a shared object and initializes it.
 `}`
 
 **See also**  
-[[Af2NetConnection:object]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetConnection-(object)), [[Af2SharedObject get]](https://github.com/affluxis/af2_cscobjc/wiki/Af2SharedObject.get), [[Af2SharedObject onSync]](https://github.com/affluxis/af2_cscobjc/wiki/Af2SharedObject.onSync)
+[[Af2NetConnection (object)]](https://github.com/affluxis/af2_cscobjc/wiki/Af2NetConnection-(object)), [[Af2SharedObject get]](https://github.com/affluxis/af2_cscobjc/wiki/Af2SharedObject.get), [[Af2SharedObject onSync]](https://github.com/affluxis/af2_cscobjc/wiki/Af2SharedObject.onSync)
