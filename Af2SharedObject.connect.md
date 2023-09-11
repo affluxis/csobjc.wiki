@@ -11,8 +11,8 @@ Method; connects to a remote shared object on the server through the specified c
 The following example connects to a shared object and initializes it.
 
 `- (void)getMaster {`  
-  `[trace:@"getMaster called];`  
-  `master = [Af2SharedObject get:@"master", pesistence:YES);`  
+  `NSLog(@"%@%@", @"getMaster called"];`  
+  `master = [Af2SharedObject get:@"master" pesistence:YES);`  
   `[master setDelegate:self];`  
   `[master connect:con];`  
 `}`  
