@@ -19,7 +19,7 @@ The following example shows how to publish and then play back a stream.
 `connection = [[Af2NetConnection alloc] init];`  
 `[connection connect:@"subdomain.domain.com/appName/appInstance"];`  
 `srcStream = [[Af2NetStream alloc] init:connection];`  
-`[srcStream publish"@"stephen"];`  
+`[srcStream publish:@"stephen"];`  
 `[srcStream attachVideo:[Af2Camera get]];`  
   
 `// To stop publishing and recording`  
