@@ -19,5 +19,5 @@ The following examples show a few ways shared objects are called within client p
 `// Create a remote shared object that is persistent on the server`  
 `nc = [[Af2NetConnection alloc] init];`  
 `[nc connect:@"subdomain.domain.com/chat/room3"];`  
-`so = [Af2SharedObject get:"@users", YES);`  
+`so = [Af2SharedObject get:@"users", YES);`  
 `[so connect:nc];`
