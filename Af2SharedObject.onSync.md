@@ -1,6 +1,6 @@
 **Usage**  
 `- (void)onSync:(Af2Sync *)list {`  
-  `//Your code here`  
+  `// Your code here`  
 `};`
 
 **Parameters**  
@@ -25,13 +25,13 @@ The following example creates a function that is invoked whenever a property of 
 `// from the last time onSync() was called`  
 `- (void)onSync:(Af2Sync *)list {`  
   `if ([[list code] isEqualToString:@"success"]) {`  
-    `// deal with the 'success' case`  
-  `} else if (list.code === 'change') {`  
-    `// deal with the 'change' case`  
-  `} else if (list.code === 'delete') {`  
-    `// deal with the 'delete' case`  
-  `} else if (list.code === 'clear') {`  
-    `// deal with the 'clear' case`  
+    `// deal with the "success" case`  
+  `} else if ([[list code] isEqualToString:@"change"]) {`  
+    `// deal with the "change" case`  
+  `} else if ([[list code] isEqualToString:@"delete"]) {`  
+    `// deal with the "delete" case`  
+  `} else if ([[list code] isEqualToString:@"clear"]) {`  
+    `// deal with the "clear" case`  
   `}`  
 `}`  
 
