@@ -24,4 +24,4 @@ The following example is the client-side code that defines the `doSomething` met
   `// process the str`  
   `NSLog(@"%@%@", @"method: " [info method]);`  
   `NSLog(@"%@%@", @parameters: " [info parameters]);`  
-`};`
+`}`
