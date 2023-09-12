@@ -11,8 +11,10 @@ Method; updates the value of a property in a shared object. If you call `Af2Shar
 **Example**  
 This example uses the `Af2SharedObject.setProperty` method to create the property `city` with the value `San Francisco`.
 
+`Param *param = [[Param alloc] init];`  
+`[param setName:@"San Francisco"];`  
 `myInfo = Af2SharedObject.get('foo');`  
-`myInfo.setProperty('city', { name: 'San Francisco' });`  
+`myInfo.setProperty('city', param);`  
 
 **See also**  
 [Af2SharedObject.getProperty](https://github.com/affluxis/af2_cscjs/wiki/Af2SharedObject.data)
