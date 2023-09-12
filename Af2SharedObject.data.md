@@ -2,7 +2,7 @@
 `[myRemoteSharedObject data]`  
 
 **Description**  
-Read-only property; the collection of attributes assigned to the `data` property of the object; these attributes can be shared and/or stored. Each attribute can be an object of any of the basic Objective-C types — Array, Number, Boolean, and so on. For example, the following lines assign values to various aspects of a shared object:
+Read-only property; the collection of attributes assigned to the `data` property of the object; these attributes can be shared and/or stored. Each attribute can be an object of any of the basic Objective-C types — NSArray, NSNumber, BOOL, and so on. For example, the following lines assign values to various aspects of a shared object:
 
 `itemsArray = @[@101, @346, @483];`  
 `currentUserIsAdmin = YES;`  
