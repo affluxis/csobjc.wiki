@@ -14,4 +14,4 @@ This example uses the `[Af2SharedObject setProperty]` method to create the prope
 `Param *param = [[Param alloc] init];`  
 `[param setName:@"San Francisco"];`  
 `myInfo = [Af2SharedObject get:@"foo"];`  
-`myInfo setProperty:@"city" value:param);`  
+`[myInfo setProperty:@"city" value:param];`  
