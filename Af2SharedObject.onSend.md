@@ -1,5 +1,5 @@
 **Usage**  
-`- (void)onSend:(Af2Send *)info {`  
+`- (void)onSend:(Af2Send *)infoObject {`  
   `// Your code here`  
 `}`
 
@@ -10,11 +10,11 @@
 Event handler; invoked when a remote shared object invokes the `send` command.
 
 **Example**  
-The following example writes data about the result of a `Af2SharedObject.send` command.
+The following example writes data about the result of a `[Af2SharedObject send]` command.
 
 `- (void)onSend:(Af2Send *)info {`  
-  `log += info.method + '\n';`  
-  `log += info.parameters + '\n';`  
+  `NSLog(@"%@", info.method)`  
+  `NSLog(@"%@", info.parameters);`  
 `}`
 
 **See also**  
