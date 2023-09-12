@@ -1,5 +1,5 @@
 **Usage**  
-`[sharedInfo setProperty:name value:value);`
+`[sharedInfo setProperty:name value:value];`
 
 **Parameters**  
 `name` - The name of the property in the shared object.  
