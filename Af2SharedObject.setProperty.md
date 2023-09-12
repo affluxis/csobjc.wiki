@@ -14,10 +14,6 @@ This example uses the `Af2SharedObject.setProperty` method to create the propert
 `myInfo = Af2SharedObject.get('foo');`  
 `var addr = myInfo.getProperty('address');`  
 `myInfo.setProperty('city', { name: 'San Francisco' });`  
-`var names = sharedInfo.getPropertyNames();`  
-`for (x in names) {`  
-  `trace("Value of property " + x + " = " + names[x]);`  
-`}`
 
 **See also**  
-[[Af2SharedObject getProperty]](https://github.com/affluxis/af2_cscobjc/wiki/Af2SharedObject.data)
+[Af2SharedObject.getProperty](https://github.com/affluxis/af2_cscjs/wiki/Af2SharedObject.data)
