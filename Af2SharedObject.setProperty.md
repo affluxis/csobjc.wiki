@@ -9,10 +9,9 @@
 Method; updates the value of a property in a shared object. If you call `Af2SharedObject.setProperty` on the server side, it invokes a change message in the `Af2SharedObject.onSync` method on the client side for any client that is using the shared object. The `name` parameter on the server side is the same as an attribute of the `data` property on the client side when retrieving data.
 
 **Example**  
-This example uses the `Af2SharedObject.setProperty` method to create the property `city` with the value `San Francisco`. It then enumerates all the property values in a for loop and prints out the results by using a `trace` action.
+This example uses the `Af2SharedObject.setProperty` method to create the property `city` with the value `San Francisco`.
 
 `myInfo = Af2SharedObject.get('foo');`  
-`var addr = myInfo.getProperty('address');`  
 `myInfo.setProperty('city', { name: 'San Francisco' });`  
 
 **See also**  
