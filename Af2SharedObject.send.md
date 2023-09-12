@@ -20,8 +20,8 @@ The following example is the client-side code that defines the `doSomething` met
 `[connection connect:@"subdomain.domain.com/someApp"];`  
 `var x = [Af2SharedObject get:@"foo" persistence:YES);`  
 `[x connect:connection];`  
-`- (void)onSend:(Af2Send *) info {`  
+`- (void)onSend:(Af2Send *) info{`  
   `// process the str`  
-  `NSLog(@"%@%@", @"method: " [info method]);`  
-  `NSLog(@"%@%@", @"parameters: " [info parameters]);`  
+  `NSLog(@"%@%@", @"method: ", [info method]);`  
+  `NSLog(@"%@%@", @"parameters: ", [info parameters]);`  
 `}`
