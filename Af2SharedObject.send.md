@@ -12,7 +12,7 @@ Method; executes a method in a client and server-side scripts. You can use `[Af2
 This example calls the `[Af2SharedObject send]` method to execute the `doSomething` method in the client-side and passes `doSomething` the string 'this is a test'.
 
 `var myShared = [Af2SharedObject get:@"foo" persistence:YES);`  
-`[myShared send:@"doSomething" parameters:"this is a test"];`
+`[myShared send:@"doSomething" parameters:@"this is a test"];`
 
 The following example is the client-side code that defines the `doSomething` method:
 
@@ -23,5 +23,5 @@ The following example is the client-side code that defines the `doSomething` met
 `- (void)onSend:(Af2Send *) info {`  
   `// process the str`  
   `NSLog(@"%@%@", @"method: " [info method]);`  
-  `NSLog(@"%@%@", @parameters: " [info parameters]);`  
+  `NSLog(@"%@%@", @"parameters: " [info parameters]);`  
 `}`
