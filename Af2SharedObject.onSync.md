@@ -1,6 +1,6 @@
 **Usage**  
-`Af2SharedObject.onSync = function(list) {`  
-  `return;`  
+`- (void)onSync:(Af2Sync *)list {`  
+  `//Your code here`  
 `};`
 
 **Parameters**  
@@ -19,12 +19,12 @@ Event handler; invoked when a shared object changes. You should set this method 
 **Example**  
 The following example creates a function that is invoked whenever a property of the shared object so changes:
 
-`so = Af2SharedObject.get('MasterUserList', true);`  
+`so = [Af2SharedObject get:@"MasterUserList" persistence:YES);`  
 `// the list parameter is an array of objects containing information`  
 `// about successfully changed properties`  
 `// from the last time onSync() was called`  
-`so.onSync = function(list) {`  
-  `if (list.code === 'success') {`  
+`- (void)onSync:(Af2Sync *)list {`  
+  `if (list code IsEqualToString:"success") {`  
     `// deal with the 'success' case`  
   `} else if (list.code === 'change') {`  
     `// deal with the 'change' case`  
