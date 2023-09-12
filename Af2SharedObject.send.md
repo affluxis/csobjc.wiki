@@ -9,7 +9,7 @@
 Method; executes a method in a client and server-side scripts. You can use `[Af2SharedObject send]` to asynchronously execute a method on all the clients subscribing to a shared object.
 
 **Example**  
-This example calls the `Af2SharedObject.send` method to execute the `doSomething` method in the client-side and passes `doSomething` the string 'this is a test'.
+This example calls the `[Af2SharedObject send]` method to execute the `doSomething` method in the client-side and passes `doSomething` the string 'this is a test'.
 
 `var myShared = [Af2SharedObject get:@"foo" persistence:YES);`  
 `[myShared send:@"doSomething" parameters:"this is a test"];`
@@ -20,7 +20,7 @@ The following example is the client-side code that defines the `doSomething` met
 `[connection connect:@"subdomain.domain.com/someApp"];`  
 `var x = [Af2SharedObject get:@"foo" persistence:YES);`  
 `[x connect:connection];`  
-`- (void)onSend:(Af2Send *) info -> {`  
+`- (void)onSend:(Af2Send *) info {`  
   `// process the str`  
   `NSLog(@"%@%@", @"method: " [info method]);`  
   `NSLog(@"%@%@", @parameters: " [info parameters]);`  
