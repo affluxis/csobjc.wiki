@@ -1,5 +1,5 @@
 **Usage**  
-`so.onSend = function(infoObject) {`  
+`- (void)onSend:(Af2Send *)info {`  
   `// Your code here`  
 `}`
 
@@ -12,7 +12,7 @@ Event handler; invoked when a remote shared object invokes the `send` command.
 **Example**  
 The following example writes data about the result of a `Af2SharedObject.send` command.
 
-`so.onSend = function(info) {`  
+`- (void)onSend:(Af2Send *)info {`  
   `log += info.method + '\n';`  
   `log += info.parameters + '\n';`  
 `}`
