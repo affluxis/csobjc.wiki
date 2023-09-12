@@ -24,7 +24,7 @@ The following example creates a function that is invoked whenever a property of 
 `// about successfully changed properties`  
 `// from the last time onSync() was called`  
 `- (void)onSync:(Af2Sync *)list {`  
-  `if ([list code isEqualToString:"success"]) {`  
+  `if ([[list code] isEqualToString:@"success"]) {`  
     `// deal with the 'success' case`  
   `} else if (list.code === 'change') {`  
     `// deal with the 'change' case`  
