@@ -6,7 +6,7 @@ Read-only property; the collection of attributes assigned to the `data` property
 
 `itemsArray = @[@101, @346, @483];`  
 `currentUserIsAdmin = YES;`  
-`currentUserName = [@"Ramona"];`  
+`currentUserName = @"Ramona";`  
 `[so setProperty:@"itemNumbers" value:itemsArray];`  
 `[so setProperty:@"adminPrivileges" value:currentUserIsAdmin];`  
 `[so setProperty:@"userName" value:currentUserName];`
