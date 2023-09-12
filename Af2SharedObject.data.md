@@ -1,17 +1,17 @@
 **Usage**  
-`myRemoteSharedObject.data`  
+`[myRemoteSharedObject data]`  
 
 **Description**  
-Read-only property; the collection of attributes assigned to the `data` property of the object; these attributes can be shared and/or stored. Each attribute can be an object of any of the basic JavaScript types — Array, Number, Boolean, and so on. For example, the following lines assign values to various aspects of a shared object:
+Read-only property; the collection of attributes assigned to the `data` property of the object; these attributes can be shared and/or stored. Each attribute can be an object of any of the basic Objective-C types — Array, Number, Boolean, and so on. For example, the following lines assign values to various aspects of a shared object:
 
 `itemsArray = @[@101, @346, @483];`  
-`currentUserIsAdmin = true;`  
-`currentUserName = 'Ramona';`  
-`so.setProperty('itemNumbers', itemsArray);`  
-`so.setProperty('adminPrivileges', currentUserIsAdmin);`  
-`so.setProperty('userName', currentUserName);`
+`currentUserIsAdmin = YES;`  
+`currentUserName = [@"Ramona"];`  
+`[so setProperty:@"itemNumbers" value:itemsArray];`  
+`[so setProperty:@"adminPrivileges" value:currentUserIsAdmin];`  
+`[so setProperty:@"userName" value:currentUserName];`
 
-All attributes of a shared object’s `data` property are available to all clients connected to the shared object, and all of them are saved if the object is persistent. If you assign `undefined` to the attribute of a remote shared object, the server deletes the attribute, and `Af2SharedObject.onSync` is invoked with a code property of `delete`.
+All attributes of a shared object’s `data` property are available to all clients connected to the shared object, and all of them are saved if the object is persistent. If you assign `nil` to the attribute of a remote shared object, the server deletes the attribute, and `[Af2SharedObject onSync]` is invoked with a code property of `delete`.
 
 **Example**  
 The following example sets the current stream to the user’s selection.
