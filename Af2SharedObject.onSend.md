@@ -13,7 +13,7 @@ Event handler; invoked when a remote shared object invokes the `send` command.
 The following example writes data about the result of a `[Af2SharedObject send]` command.
 
 `- (void)onSend:(Af2Send *)info {`  
-  `NSLog(@"%@", info.method)`  
+  `NSLog(@"%@", info.method);`  
   `NSLog(@"%@", info.parameters);`  
 `}`
 
