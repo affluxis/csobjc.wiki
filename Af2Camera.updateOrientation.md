@@ -1,16 +1,16 @@
 **Usage**  
-`[activeCamera updateFrame:rect]`
+`[activeCamera updateOrientation:rect]`
 
 **Parameters**  
-`rect` - A CGRect value to position the frame of the camera horizontally and vertically.  
+`orientation` - UIDeviceOrientation value to specify the current camera orientation.  
 
 **Description**  
-Method; sets the camera frame position in the view that best meets the specified requirements. 
+Method; sets the local camera orientation in the view according to the value specified. 
 
 **Example**  
-The following example positions the camera frame.  
+The following example updates the camera orientation.  
 
-`[myCam updateFrame:CGRectMake(0, 10, 240, 320)];`
+`[myCam updateOrientation:UIDeviceOrientationPortrait];`
 
 **See also**  
-[[Af2Camera height]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.height), [[Af2Camera width]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.width) 
+[[Af2Camera setMode]](https://github.com/affluxis/af2_cscobjc/wiki/Af2Camera.setMode)  
