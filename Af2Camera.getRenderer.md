@@ -1,5 +1,5 @@
 **Usage**  
-`myCam.getRenderer()`  
+`[myCam getRenderer]`  
 
 **Returns**  
 A visual representation of a (local) publishing video feed.
