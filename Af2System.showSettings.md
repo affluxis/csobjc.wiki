@@ -1,5 +1,5 @@
 **Usage**  
-`[Af2System showSettings:[panel]]`  
+`[Af2System showSettings:panel]`  
 
 **Parameters**  
 `panel` - A number that specifies which capabilities panel to display, as described below.
