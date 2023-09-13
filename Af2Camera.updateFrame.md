@@ -9,6 +9,7 @@ Method; sets the camera frame position in the view that best meets the specified
 
 **Example**  
 The following example positions the camera frame.  
+
 `[myCam updateFrame:CGRectMake(0, 10, 240, 320)];`
 
 **See also**  
