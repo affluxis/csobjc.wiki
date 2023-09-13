@@ -5,7 +5,7 @@
 `rect` - A CGRect value to position the frame of the camera horizontally and vertically.  
 
 **Description**  
-Method; sets the camera frame position in the view that best meets the specified requirements. 
+Method; sets the local camera frame position in the view that best meets the specified requirements. 
 
 **Example**  
 The following example positions the camera frame.  
