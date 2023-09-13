@@ -1,8 +1,8 @@
 **Usage**  
-`[activeCamera updateOrientation:rect]`
+`[activeCamera updateOrientation:orientation]`
 
 **Parameters**  
-`orientation` - UIDeviceOrientation value to specify the current camera orientation.  
+`orientation` - A UIDeviceOrientation value to specify the current camera orientation.  
 
 **Description**  
 Method; sets the local camera orientation in the view according to the value specified. 
