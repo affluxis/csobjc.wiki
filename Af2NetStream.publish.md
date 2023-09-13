@@ -2,7 +2,7 @@
 `[mystream publish:whatToPublish | no]`  
 
 **Parameters**  
-`whatToPublish` - A string that identifies the stream. If you pass `@"no"` or an empty string, the publish operation stops. Subscribers to this stream must pass this same name when they call `[Af2NetStream play]`.  
+`whatToPublish` - A string that identifies the stream. If you pass `@"no"`, the publish operation stops. Subscribers to this stream must pass this same name when they call `[Af2NetStream play]`.  
 
 **Description**  
 Method; sends streaming audio/video from the client to the server. This method is available only to the publisher of the specified stream. You don’t use this command when you want to let a subscriber play a stream that has already been published. For example, assume you have recorded a stream named "allAboutMe." To enable someone to play it back, you need only open a stream for the subscriber to use:
