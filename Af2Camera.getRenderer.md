@@ -5,4 +5,4 @@
 A visual representation of a (local) publishing video feed.
 
 **Description**  
-Read-only property; references a local attached camera.
+Read-only property; references a locally attached camera.
