@@ -9,7 +9,7 @@
 `success` - A server change of the shared object was accepted.  
 `change` - A property was changed by another subscriber.  
 `delete` - A property was deleted. This notification can occur when a server deletes a shared object or if another subscriber deletes a property.  
-`clear` - All the properties of a shared object are deleted.  
+`clear` - All the properties of a shared object are deleted. In this case, the `name` property contains the name of the Af2SharedObject.  
 `name` - The name of a property that has changed or been deleted.  
 `oldValue` - The old value of the property. This is only valid for the change and delete codes.
 
