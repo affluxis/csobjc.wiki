@@ -11,7 +11,7 @@ Method; sets the maximum amount of bandwidth per second or the required audio/vi
 **Example**  
 The following examples illustrate how to use this method to control bandwidth.
 
-`// Ensure that no more than 8192 (8K/second) is used to send video`  
+`// Ensure that no more than 8192 (8K/second) is used to playback audio/video`  
 `[ns setQuality:8192 microphoneBandwidth:8192];`
 
 **See also**  
