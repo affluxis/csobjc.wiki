@@ -2,7 +2,7 @@
 `[ns setQuality:cameraBandwidth microphoneBandwidth:microphoneBandwidth]`
 
 **Parameters**  
-`cameraBandwidth` - An integer that specifies the maximum amount of bandwidth the current incoming video feed can use, in bytes per second. The default value is 125000 KB/s, 1 Mbps.   
+`cameraBandwidth` - An integer that specifies the maximum amount of bandwidth the current incoming video feed can use, in bytes per second. The default value is 125000 KB/s, 1 Mbps.  
 `microphoneBandwidth` - An integer that specifies the maximum amount of bandwidth the current incoming audio feed can use, in bytes per second. The default value is 125000 KB/s, 1 Mbps. 
 
 **Description**  
